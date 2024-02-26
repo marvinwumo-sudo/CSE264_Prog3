@@ -1,0 +1,48 @@
+
+.center-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  #container {
+    background-color: #4EFF0F;
+    
+    padding: 20px;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  th, td {
+    padding: 10px;
+    text-align: center;
+  }
+  
+  .title {
+    font-size: 18px;
+    font-weight: bold;
+  }
+  
+  .btn a {
+    text-decoration: none;
+    color:#2c2b10;
+    font-weight: bold;
+  }
+  
+
+  
+  .days {
+    background-color: #B3FF0F;
+  }
+  
+  .days th {
+    font-weight: bold;
+  }
+  
+  .today {
+    background-color: #FFDE1F;
+  }
